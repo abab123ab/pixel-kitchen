@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>像素小灶 · 我的家常菜谱</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <button class="brand" id="home"><span data-icon="egg"></span>像素小灶</button>
+        <nav>
+          <button id="library" aria-pressed="true"><span data-icon="book"></span>菜谱集</button>
+          <button id="favorites" aria-pressed="false"><span data-icon="heart"></span>我的收藏</button>
+        </nav>
+        <label class="search"
+          ><span data-icon="search"></span
+          ><input id="query" type="search" aria-label="搜索菜名或食材" placeholder="搜索菜名或食材"
+        /></label>
+        <button id="add" class="raised"><span aria-hidden="true">＋</span>添加菜谱</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div class="scene"></div>
+        <div class="copy">
+          <h1>今天吃什么<span>？</span></h1>
+          <p>跟着像素小厨，一步步学做家常菜</p>
+          <button class="raised yellow" id="random"><span data-icon="dice"></span>随机选一道</button>
+        </div>
+      </section>
+      <div class="filterbar">
+        <div id="filters" role="group" aria-label="菜谱分类"></div>
+        <label class="order"
+          ><span data-icon="sort"></span
+          ><select id="sort" aria-label="菜谱排序">
+            <option>默认排序</option>
+            <option>用时最短</option>
+            <option>简单优先</option>
+          </select></label
+        >
+      </div>
+      <div id="grid"></div>
+    </main>
+    <dialog id="dialog" aria-labelledby="heading"></dialog>
+    <div id="toast" role="status"></div>
+    <script src="recipes.js"></script>
+    <script src="motion.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
